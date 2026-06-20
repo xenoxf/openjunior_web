@@ -1,0 +1,63 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Acerca de OpenJunior">
+  <section class="max-w-4xl mx-auto px-4 py-16">
+    <h1 class="text-4xl font-bold text-center mb-12">Acerca de OpenJunior</h1>
+
+    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-8">
+      <h2 class="text-2xl font-semibold mb-4">¿Qué es OpenJunior?</h2>
+      <p class="text-gray-600 leading-relaxed mb-4">
+        OpenJunior es una interfaz amigable y accesible para <strong>OpenCode</strong>, 
+        un asistente de IA agente que trabaja con tu código. Está basado en el proyecto 
+        <strong>OpenChamber</strong>, que proporciona los runtimes de UI (web, escritorio y VS Code) 
+        para interactuar con un servidor OpenCode.
+      </p>
+      <p class="text-gray-600 leading-relaxed">
+        OpenJunior busca hacer que la IA de código abierto sea accesible para todos, 
+        con una interfaz limpia, simple y en español.
+      </p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-8">
+      <h2 class="text-2xl font-semibold mb-4">Créditos</h2>
+      <p class="text-gray-600 leading-relaxed mb-4">
+        <strong>OpenChamber</strong> fue creado por <strong>Bohdan Triapitsyn</strong> 
+        y está disponible bajo la licencia MIT. Este proyecto no sería posible sin su trabajo.
+      </p>
+      <a href="https://github.com/btriapitsyn/openchamber" target="_blank" 
+         class="inline-flex items-center gap-2 text-indigo-600 hover:text-indigo-700 font-medium">
+        Ver OpenChamber en GitHub &rarr;
+      </a>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-8">
+      <h2 class="text-2xl font-semibold mb-4">Tecnología</h2>
+      <p class="text-gray-600 leading-relaxed mb-4">
+        OpenJunior se integra con <strong>OpenCode</strong>, un servidor de IA agente 
+        de código abierto. OpenCode proporciona la inteligencia y las capacidades de agente; 
+        OpenJunior proporciona la experiencia de usuario.
+      </p>
+      <a href="https://opencode.ai" target="_blank" 
+         class="inline-flex items-center gap-2 text-indigo-600 hover:text-indigo-700 font-medium">
+        Conoce OpenCode &rarr;
+      </a>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+      <h2 class="text-2xl font-semibold mb-4">Mantenimiento</h2>
+      <p class="text-gray-600 leading-relaxed">
+        OpenJunior es mantenido por <strong>Junior XF</strong> con el objetivo de hacer 
+        la IA accesible para todos. Si tienes preguntas, sugerencias o quieres contribuir, 
+        visita nuestro repositorio en GitHub.
+      </p>
+      <div class="mt-6">
+        <a href="https://github.com/xenoxf/openjunior" target="_blank"
+           class="inline-flex items-center gap-2 gradient-bg text-white font-semibold px-6 py-3 rounded-xl shadow hover:shadow-lg transition">
+          GitHub de OpenJunior
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,81 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Descargar OpenJunior">
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <h1 class="text-4xl font-bold text-center mb-4">Descargar OpenJunior</h1>
+    <p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">
+      Elige tu plataforma y comienza a usar OpenJunior. Totalmente gratis, sin registro.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-8 mb-16">
+      <!-- macOS -->
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 text-center card-hover">
+        <div class="text-5xl mb-4">🍎</div>
+        <h2 class="text-xl font-bold mb-2">macOS</h2>
+        <p class="text-gray-500 text-sm mb-6">Apple Silicon & Intel</p>
+        <p class="text-gray-600 text-sm mb-6">Version 1.0.0 &bull; DMG &bull; 85 MB</p>
+        <a href="#" class="inline-block gradient-bg text-white font-semibold px-6 py-3 rounded-xl shadow hover:shadow-lg transition w-full text-center">
+          Descargar para macOS
+        </a>
+        <p class="text-xs text-gray-400 mt-2">macOS 13+ requerido</p>
+      </div>
+
+      <!-- Windows -->
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 text-center card-hover">
+        <div class="text-5xl mb-4">🪟</div>
+        <h2 class="text-xl font-bold mb-2">Windows</h2>
+        <p class="text-gray-500 text-sm mb-6">Windows 10 / 11</p>
+        <p class="text-gray-600 text-sm mb-6">Version 1.0.0 &bull; EXE &bull; 72 MB</p>
+        <a href="#" class="inline-block gradient-bg text-white font-semibold px-6 py-3 rounded-xl shadow hover:shadow-lg transition w-full text-center">
+          Descargar para Windows
+        </a>
+        <p class="text-xs text-gray-400 mt-2">Windows 10+ requerido</p>
+      </div>
+
+      <!-- Linux -->
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 text-center card-hover">
+        <div class="text-5xl mb-4">🐧</div>
+        <h2 class="text-xl font-bold mb-2">Linux</h2>
+        <p class="text-gray-500 text-sm mb-6">.AppImage</p>
+        <p class="text-gray-600 text-sm mb-6">Version 1.0.0 &bull; AppImage &bull; 80 MB</p>
+        <a href="#" class="inline-block gradient-bg text-white font-semibold px-6 py-3 rounded-xl shadow hover:shadow-lg transition w-full text-center">
+          Descargar para Linux
+        </a>
+        <p class="text-xs text-gray-400 mt-2">glibc 2.28+ requerido</p>
+      </div>
+    </div>
+
+    <!-- System Requirements -->
+    <div class="bg-gray-100 rounded-2xl p-8 mb-16">
+      <h2 class="text-2xl font-bold mb-6 text-center">Requisitos del Sistema</h2>
+      <div class="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+        <div>
+          <h3 class="font-semibold mb-3">Mínimos</h3>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li>• Sistema operativo: macOS 13+, Windows 10+, Linux (glibc 2.28+)</li>
+            <li>• RAM: 4 GB</li>
+            <li>• Almacenamiento: 500 MB libres</li>
+            <li>• Conexión a internet</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-3">Recomendados</h3>
+          <ul class="space-y-2 text-sm text-gray-600">
+            <li>• RAM: 8 GB o más</li>
+            <li>• GPU compatible con aceleración gráfica</li>
+            <li>• Conexión a internet de banda ancha</li>
+            <li>• Resolución de pantalla 1280x720+</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Note -->
+    <div class="text-center text-sm text-gray-500">
+      <p>OpenJunior es una aplicación de escritorio basada en OpenChamber.</p>
+      <p class="mt-1">Visita <a href="https://github.com/xenoxf/openjunior" class="text-indigo-600 hover:underline">nuestro GitHub</a> para ver el código fuente.</p>
+    </div>
+  </section>
+</Layout>
